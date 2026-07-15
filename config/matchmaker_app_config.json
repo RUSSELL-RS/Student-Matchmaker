@@ -1,0 +1,24 @@
+{
+    "meta": {
+        "version": "v1",
+        "app_name": "Student-Matchmaker",
+        "log_prefix": "student_matchmaker"
+    },
+    "database": {
+        "pool": {
+            "name": "student_matchmaker_pool",
+            "size": 10,
+            "reset_session": true,
+            "use_pure": true
+        },
+        "connection": {
+            "config": {
+                "database": "student_matchmaker",
+                "user": "root",
+                "password": "",
+                "host": "localhost",
+                "port": 3306
+            }
+        }
+    }
+}

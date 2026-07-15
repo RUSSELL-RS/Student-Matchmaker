@@ -1,0 +1,53 @@
+erDiagram
+    TUTOR ||--o{ TUTOR_SUBJECT_XREF : teaches
+    SUBJECT ||--o{ TUTOR_SUBJECT_XREF : "is taught in"
+    STUDENT ||--o{ STUDENT_REQUEST : submits
+    SUBJECT ||--o{ STUDENT_REQUEST : "is requested in"
+    TUTOR |o--o{ STUDENT_REQUEST : "is matched to"
+
+    TUTOR {
+        int tutor_id PK
+        varchar first_name
+        varchar last_name
+        varchar email UK
+        varchar phone
+        text bio
+        decimal hourly_rate
+        tinyint active
+        timestamp created_at
+    }
+
+    SUBJECT {
+        int subject_id PK
+        varchar name UK
+        varchar category
+        varchar level
+        timestamp created_at
+    }
+
+    STUDENT {
+        int student_id PK
+        varchar first_name
+        varchar last_name
+        varchar email UK
+        varchar phone
+        varchar grade_level
+        timestamp created_at
+    }
+
+    TUTOR_SUBJECT_XREF {
+        int tutor_id PK "FK"
+        int subject_id PK "FK"
+        varchar proficiency
+        timestamp created_at
+    }
+
+    STUDENT_REQUEST {
+        int request_id PK
+        int student_id FK
+        int subject_id FK
+        enum status
+        int matched_tutor_id FK
+        varchar notes
+        timestamp requested_at
+    }

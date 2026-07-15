@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 600" font-family="Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Student-Matchmaker entity-relationship diagram</title>
+<desc id="d">Five tables: tutor and subject linked many-to-many via tutor_subject_xref; student_request references student, subject, and optionally tutor.</desc>
+<rect x="0" y="0" width="940" height="600" fill="#FFFFFF"/>
+<text x="40" y="560" font-size="10.5" fill="#9A6700" font-weight="700">PK</text><text x="62" y="560" font-size="10.5" fill="#6E7781">primary key</text>
+<text x="160" y="560" font-size="10.5" fill="#0F6E56" font-weight="700">FK</text><text x="182" y="560" font-size="10.5" fill="#6E7781">foreign key</text>
+<text x="285" y="560" font-size="10.5" fill="#9A6700" font-weight="700">UK</text><text x="308" y="560" font-size="10.5" fill="#6E7781">unique</text>
+<text x="390" y="560" font-size="10.5" fill="#1F2328" font-weight="700">1 … ∞</text><text x="440" y="560" font-size="10.5" fill="#6E7781">one-to-many</text>
+<line x1="254" y1="159.0" x2="360" y2="137.5" stroke="#57606A" stroke-width="1.6"/>
+<circle cx="254" cy="159.0" r="3" fill="#57606A"/>
+<circle cx="360" cy="137.5" r="3" fill="#57606A"/>
+<rect x="261.0" y="131.25" width="92" height="16" rx="8" fill="#EAF1FB" stroke="#1F6FEB" stroke-width="0.8"/>
+<text x="307.0" y="142.25" text-anchor="middle" font-size="10" fill="#1F6FEB" font-weight="600">teaches</text>
+<text x="254" y="153.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">1</text>
+<text x="360" y="131.5" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">∞</text>
+<line x1="803.0" y1="214" x2="592" y2="137.5" stroke="#57606A" stroke-width="1.6"/>
+<circle cx="803.0" cy="214" r="3" fill="#57606A"/>
+<circle cx="592" cy="137.5" r="3" fill="#57606A"/>
+<rect x="651.5" y="158.75" width="92" height="16" rx="8" fill="#EAF1FB" stroke="#1F6FEB" stroke-width="0.8"/>
+<text x="697.5" y="169.75" text-anchor="middle" font-size="10" fill="#1F6FEB" font-weight="600">taught in</text>
+<text x="803.0" y="208" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">1</text>
+<text x="592" y="131.5" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">∞</text>
+<line x1="254" y1="510.0" x2="360" y2="452.0" stroke="#57606A" stroke-width="1.6"/>
+<circle cx="254" cy="510.0" r="3" fill="#57606A"/>
+<circle cx="360" cy="452.0" r="3" fill="#57606A"/>
+<rect x="261.0" y="464.0" width="92" height="16" rx="8" fill="#EAF1FB" stroke="#1F6FEB" stroke-width="0.8"/>
+<text x="307.0" y="475.0" text-anchor="middle" font-size="10" fill="#1F6FEB" font-weight="600">submits</text>
+<text x="254" y="504.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">1</text>
+<text x="360" y="446.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">∞</text>
+<line x1="803.0" y1="336" x2="592" y2="452.0" stroke="#57606A" stroke-width="1.6"/>
+<circle cx="803.0" cy="336" r="3" fill="#57606A"/>
+<circle cx="592" cy="452.0" r="3" fill="#57606A"/>
+<rect x="651.5" y="377.0" width="92" height="16" rx="8" fill="#EAF1FB" stroke="#1F6FEB" stroke-width="0.8"/>
+<text x="697.5" y="388.0" text-anchor="middle" font-size="10" fill="#1F6FEB" font-weight="600">requested in</text>
+<text x="803.0" y="330" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">1</text>
+<text x="592" y="446.0" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">∞</text>
+<path d="M147.0 258 L147.0 350 L360 350 L360 390" fill="none" stroke="#57606A" stroke-width="1.6" stroke-dasharray="5 3"/>
+<circle cx="147.0" cy="258" r="3" fill="#57606A"/>
+<circle cx="360" cy="390" r="3" fill="#57606A"/>
+<rect x="201.5" y="341" width="104" height="16" rx="8" fill="#FBF1E7" stroke="#9A6700" stroke-width="0.8"/>
+<text x="253.5" y="353" text-anchor="middle" font-size="10" fill="#9A6700" font-weight="600">matched to (0..1)</text>
+<text x="147.0" y="272" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">1</text>
+<text x="350" y="386" text-anchor="middle" font-size="11" font-weight="700" fill="#1F2328">∞</text>
+<rect x="40" y="60" width="214" height="198" rx="7" fill="#FFFFFF" stroke="#C4C9D4" stroke-width="1.2"/>
+<path d="M40 87 L40 67 Q40 60 47 60 L247 60 Q254 60 254 67 L254 87 Z" fill="#1F6FEB"/>
+<text x="147.0" y="78" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">TUTOR</text>
+<text x="50" y="100" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">tutor_id</text>
+<text x="244" y="100" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="180" y="100" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK</text>
+<rect x="41" y="106" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="119" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">first_name</text>
+<text x="244" y="119" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="50" y="138" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">last_name</text>
+<text x="244" y="138" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="41" y="144" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="157" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">email</text>
+<text x="244" y="157" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="180" y="157" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#6E7781">UK</text>
+<text x="50" y="176" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">phone</text>
+<text x="244" y="176" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="41" y="182" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="195" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">bio</text>
+<text x="244" y="195" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TEXT</text>
+<text x="50" y="214" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">hourly_rate</text>
+<text x="244" y="214" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">DECIMAL</text>
+<rect x="41" y="220" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="233" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">active</text>
+<text x="244" y="233" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TINYINT</text>
+<text x="50" y="252" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">created_at</text>
+<text x="244" y="252" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TIMESTAMP</text>
+<rect x="40" y="430" width="214" height="160" rx="7" fill="#FFFFFF" stroke="#C4C9D4" stroke-width="1.2"/>
+<path d="M40 457 L40 437 Q40 430 47 430 L247 430 Q254 430 254 437 L254 457 Z" fill="#1F6FEB"/>
+<text x="147.0" y="448" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">STUDENT</text>
+<text x="50" y="470" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">student_id</text>
+<text x="244" y="470" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="180" y="470" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK</text>
+<rect x="41" y="476" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="489" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">first_name</text>
+<text x="244" y="489" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="50" y="508" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">last_name</text>
+<text x="244" y="508" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="41" y="514" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="527" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">email</text>
+<text x="244" y="527" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="180" y="527" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#6E7781">UK</text>
+<text x="50" y="546" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">phone</text>
+<text x="244" y="546" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="41" y="552" width="212" height="19" fill="#F6F8FA"/>
+<text x="50" y="565" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">grade_level</text>
+<text x="244" y="565" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="50" y="584" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">created_at</text>
+<text x="244" y="584" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TIMESTAMP</text>
+<rect x="360" y="86" width="232" height="103" rx="7" fill="#FFFFFF" stroke="#C4C9D4" stroke-width="1.2"/>
+<path d="M360 113 L360 93 Q360 86 367 86 L585 86 Q592 86 592 93 L592 113 Z" fill="#1F6FEB"/>
+<text x="476.0" y="104" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">TUTOR_SUBJECT_XREF</text>
+<text x="370" y="126" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">tutor_id</text>
+<text x="582" y="126" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="126" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK·FK</text>
+<rect x="361" y="132" width="230" height="19" fill="#F6F8FA"/>
+<text x="370" y="145" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">subject_id</text>
+<text x="582" y="145" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="145" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK·FK</text>
+<text x="370" y="164" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">proficiency</text>
+<text x="582" y="164" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="361" y="170" width="230" height="19" fill="#F6F8FA"/>
+<text x="370" y="183" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">created_at</text>
+<text x="582" y="183" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TIMESTAMP</text>
+<rect x="360" y="372" width="232" height="160" rx="7" fill="#FFFFFF" stroke="#C4C9D4" stroke-width="1.2"/>
+<path d="M360 399 L360 379 Q360 372 367 372 L585 372 Q592 372 592 379 L592 399 Z" fill="#1F6FEB"/>
+<text x="476.0" y="390" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">STUDENT_REQUEST</text>
+<text x="370" y="412" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">request_id</text>
+<text x="582" y="412" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="412" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK</text>
+<rect x="361" y="418" width="230" height="19" fill="#F6F8FA"/>
+<text x="370" y="431" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">student_id</text>
+<text x="582" y="431" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="431" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#0F6E56">FK</text>
+<text x="370" y="450" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">subject_id</text>
+<text x="582" y="450" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="450" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#0F6E56">FK</text>
+<rect x="361" y="456" width="230" height="19" fill="#F6F8FA"/>
+<text x="370" y="469" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">status</text>
+<text x="582" y="469" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">ENUM</text>
+<text x="370" y="488" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">matched_tutor_id</text>
+<text x="582" y="488" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="518" y="488" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#0F6E56">FK</text>
+<rect x="361" y="494" width="230" height="19" fill="#F6F8FA"/>
+<text x="370" y="507" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">notes</text>
+<text x="582" y="507" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="370" y="526" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">requested_at</text>
+<text x="582" y="526" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TIMESTAMP</text>
+<rect x="700" y="214" width="206" height="122" rx="7" fill="#FFFFFF" stroke="#C4C9D4" stroke-width="1.2"/>
+<path d="M700 241 L700 221 Q700 214 707 214 L899 214 Q906 214 906 221 L906 241 Z" fill="#1F6FEB"/>
+<text x="803.0" y="232" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">SUBJECT</text>
+<text x="710" y="254" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#1F2328">subject_id</text>
+<text x="896" y="254" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">INT</text>
+<text x="832" y="254" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#9A6700">PK</text>
+<rect x="701" y="260" width="204" height="19" fill="#F6F8FA"/>
+<text x="710" y="273" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">name</text>
+<text x="896" y="273" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="832" y="273" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="700" fill="#6E7781">UK</text>
+<text x="710" y="292" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">category</text>
+<text x="896" y="292" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<rect x="701" y="298" width="204" height="19" fill="#F6F8FA"/>
+<text x="710" y="311" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">level</text>
+<text x="896" y="311" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">VARCHAR</text>
+<text x="710" y="330" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#1F2328">created_at</text>
+<text x="896" y="330" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6E7781">TIMESTAMP</text>
+</svg>
